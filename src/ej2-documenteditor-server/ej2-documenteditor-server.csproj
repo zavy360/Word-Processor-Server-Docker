@@ -9,6 +9,9 @@
 
   <ItemGroup>
     <None Remove="Data\customDict.dic" />
+    <None Remove="Data\en_AU.aff" />
+    <None Remove="Data\en_AU.dic" />
+    <None Remove="Data\LICENCE_en_AU.txt" />
     <None Remove="Data\en_US.aff" />
     <None Remove="Data\en_US.dic" />
     <None Remove="Data\Getting Started.docx" />
@@ -16,6 +19,18 @@
 
   <ItemGroup>
     <Content Include="Data\customDict.dic">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <!-- en-AU (LCID 3081) is the dictionary the Zavy editor checks against; en-US is kept
+         registered so a client on an older bundle still gets a working spell check. -->
+    <Content Include="Data\en_AU.aff">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\en_AU.dic">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <!-- SCOWL/VarCon licence requires the copyright notice to travel with the word list. -->
+    <Content Include="Data\LICENCE_en_AU.txt">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
     <Content Include="Data\en_US.aff">
