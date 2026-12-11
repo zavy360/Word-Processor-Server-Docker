@@ -1,5 +1,11 @@
 [
   {
+    "LanguadeID": 3081,
+    "DictionaryPath": "en_AU.dic",
+    "AffixPath": "en_AU.aff",
+    "PersonalDictPath": "customDict.dic"
+  },
+  {
     "LanguadeID": 1033,
     "DictionaryPath": "en_US.dic",
     "AffixPath": "en_US.aff",

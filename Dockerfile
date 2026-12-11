@@ -4,7 +4,9 @@ EXPOSE 80
 ENV SYNCFUSION_LICENSE_KEY=""
 ENV SPELLCHECK_DICTIONARY_PATH=""
 ENV SPELLCHECK_JSON_FILENAME=""
-ENV SPELLCHECK_CACHE_COUNT=""
+# Two dictionaries are registered in Data/spellcheck.json (en-AU and en-US), so keep
+# both cached rather than letting the default of 1 evict one on every language switch.
+ENV SPELLCHECK_CACHE_COUNT="2"
 RUN echo "deb http://deb.debian.org/debian bullseye main contrib" > /etc/apt/sources.list \
     && apt-get update \
     && apt-get install -y libfontconfig ttf-mscorefonts-installer fonts-noto-cjk
